@@ -1,0 +1,3 @@
+ALTER TABLE lessons
+ADD COLUMN video_youtube VARCHAR(255) NULL,
+ADD COLUMN video_rutube VARCHAR(255) NULL;
